@@ -1,7 +1,7 @@
 from collections import Counter
 from pathlib import Path
 
-input_path = Path("puzzle1_input.txt")
+input_path = Path("./puzzle1/puzzle1_input.txt")
 text = input_path.read_text()
 number  = [int(number) for number in text.splitlines()]
 counts = Counter(number)
